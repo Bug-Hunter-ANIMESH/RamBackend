@@ -1,0 +1,1 @@
+ALTER TABLE "tasks" ADD COLUMN "sortOrder" integer DEFAULT 0;
